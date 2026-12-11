@@ -116,7 +116,7 @@ with `app = Roll()`, then you need to issue this command line:
 
     gunicorn mypackage.core:app --worker-class roll.worker.Worker
 
-See [gunicorn documentation](http://docs.gunicorn.org/en/stable/settings.html)
+See [gunicorn documentation](https://gunicorn.org/reference/settings/)
 for more details about the available arguments.
 
 Note: it's also recommended to install [uvloop](https://github.com/MagicStack/uvloop)
